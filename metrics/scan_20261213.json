@@ -1,0 +1,85 @@
+{
+  "generated_at": "2026-12-13T00:25:32Z",
+  "scanner": "go-safeinput-scanner",
+  "scanner_repo": "https://github.com/ravisastryk/go-safeinput",
+  "total_vulnerable": 1107968,
+  "total_stars": 7750,
+  "total_forks": 1040,
+  "results": [
+    {
+      "pattern": {
+        "name": "cwe502-json-unmarshal-interface",
+        "query": "language:go \"json.Unmarshal\" \"interface{}\"",
+        "severity": "CRITICAL",
+        "description": "CWE-502: JSON deserialization into interface{}"
+      },
+      "count": 1107968,
+      "top_repos": [
+        {
+          "name": "hakluke/haktrails",
+          "stars": 602,
+          "forks": 64,
+          "url": "https://github.com/hakluke/haktrails",
+          "file": "dsl.go"
+        },
+        {
+          "name": "git-hooks/git-hooks",
+          "stars": 418,
+          "forks": 42,
+          "url": "https://github.com/git-hooks/git-hooks",
+          "file": "dir.go"
+        },
+        {
+          "name": "mattn/go-v8",
+          "stars": 265,
+          "forks": 37,
+          "url": "https://github.com/mattn/go-v8",
+          "file": "v8.go"
+        },
+        {
+          "name": "gocraft/work",
+          "stars": 2525,
+          "forks": 352,
+          "url": "https://github.com/gocraft/work",
+          "file": "job.go"
+        },
+        {
+          "name": "fluxio/go-v8",
+          "stars": 18,
+          "forks": 3,
+          "url": "https://github.com/fluxio/go-v8",
+          "file": "v8.go"
+        },
+        {
+          "name": "scipipe/scipipe",
+          "stars": 1113,
+          "forks": 74,
+          "url": "https://github.com/scipipe/scipipe",
+          "file": "ip.go"
+        },
+        {
+          "name": "keroserene/go-webrtc",
+          "stars": 452,
+          "forks": 68,
+          "url": "https://github.com/keroserene/go-webrtc",
+          "file": "sdp.go"
+        },
+        {
+          "name": "syyongx/php2go",
+          "stars": 1636,
+          "forks": 304,
+          "url": "https://github.com/syyongx/php2go",
+          "file": "php.go"
+        },
+        {
+          "name": "manyminds/api2go",
+          "stars": 721,
+          "forks": 96,
+          "url": "https://github.com/manyminds/api2go",
+          "file": "api.go"
+        }
+      ],
+      "searched_at": "2026-12-13T00:25:32Z"
+    }
+  ]
+}
